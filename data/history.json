@@ -606,5 +606,13 @@
     "starlink_unique": 11177,
     "starlink_passes": 43206,
     "peak_simultaneous": 707
+  },
+  {
+    "date": "2026-12-05",
+    "unique_satellites": 16608,
+    "pass_count": 62058,
+    "starlink_unique": 11175,
+    "starlink_passes": 43149,
+    "peak_simultaneous": 698
   }
 ]
