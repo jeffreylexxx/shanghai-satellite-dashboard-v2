@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-09-21",
-    "unique_satellites": 16266,
-    "pass_count": 61313,
-    "starlink_unique": 11110,
-    "starlink_passes": 43629,
-    "peak_simultaneous": 706
-  },
-  {
     "date": "2026-09-22",
     "unique_satellites": 16273,
     "pass_count": 61401,
@@ -718,5 +710,13 @@
     "starlink_unique": 11139,
     "starlink_passes": 42841,
     "peak_simultaneous": 709
+  },
+  {
+    "date": "2027-01-02",
+    "unique_satellites": 16677,
+    "pass_count": 62143,
+    "starlink_unique": 11123,
+    "starlink_passes": 42740,
+    "peak_simultaneous": 713
   }
 ]
